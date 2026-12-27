@@ -23,10 +23,13 @@
     <style type="text/tailwindcss">
       @theme {
         --color-clifford: #da373d;
-        --color-coin-text: #35383F;
+        --color-coin-heading_shadow: #35383F;
         --color-coin-text: #ECEDF0;
         --color-coin-button_bg: #1F6FB0;
+        --color-coin-button_shadow: #23649b;
+        --button-shadow: 0px 4px 0px 0px #23649b;
         --color-coin-bg: #404A65;
+        --heading-shadow: 2px 2px 0px #35383f;
       }
     </style>
 
@@ -46,11 +49,11 @@ box-shadow: 0px 4px 0px 0px #23649b; -->
         font-style: normal;
       }
 
-      * {
+      /* * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
-      }
+      } */
 
       body {
         height: 100vh;
@@ -69,15 +72,19 @@ box-shadow: 0px 4px 0px 0px #23649b; -->
     </style>
     <script src="flip-coin.js"></script>
   </head>
-  <body class="kanit-regular">
-    <main>
-      <section>
-        <h1 class="text-6xl font-semibold">Flip a Coin Game</h1>
-        <h2 class="text-2xl font-semibold">Press the coin or the button to flip the coin</h2>
-        <div><img src="" alt=""></div>
-        <p>Head</p>
-        <p>Tail</p>
-        <button class="text-xl font-semibold bg-coin-button_bg">Random</button>
+  <body class="kanit-regular bg-coin-bg">
+    <main class="py-12 p-4">
+      <section class="text-center text-coin-text">
+        <h1 class="text-6xl font-semibold text-shadow-(--heading-shadow) mb-5">Flip a Coin Game</h1>
+        <h2 class="text-2xl font-semibold mb-12">Press the coin or the button to flip the coin</h2>
+        <div class="flex flex-col items-center gap-8 mb-9">
+          <img src="resources/heads.svg" alt="heads">
+          <img src="resources/shadow.svg" alt="shadow">
+        </div>
+        <!-- <div><img src="resources/tails.svg" alt="tails"></div> -->
+        <h3 class="text-2xl font-semibold mb-12">Head</h3>
+        <!-- <p>Tail</p> -->
+        <button class="text-xl font-semibold bg-coin-button_bg py-2 px-8 rounded-lg shadow-(--button-shadow)">RANDOM</button>
       </section>
     </main>  
 
