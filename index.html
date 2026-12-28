@@ -70,7 +70,6 @@ box-shadow: 0px 4px 0px 0px #23649b; -->
         text-decoration: none;
       }
     </style>
-    <script src="flip-coin.js"></script>
   </head>
   <body class="kanit-regular bg-coin-bg">
     <main class="py-12 p-4">
@@ -84,7 +83,10 @@ box-shadow: 0px 4px 0px 0px #23649b; -->
         <!-- <div><img src="resources/tails.svg" alt="tails"></div> -->
         <h3 class="text-2xl font-semibold mb-12">Head</h3>
         <!-- <p>Tail</p> -->
-        <button class="text-xl font-semibold bg-coin-button_bg py-2 px-8 rounded-lg shadow-(--button-shadow)">RANDOM</button>
+        <button 
+        id="btn_random" 
+        class="text-xl font-semibold bg-coin-button_bg py-2 px-8 rounded-lg shadow-(--button-shadow)"
+        >RANDOM</button>
       </section>
     </main>  
 
@@ -94,5 +96,7 @@ box-shadow: 0px 4px 0px 0px #23649b; -->
         >devChallenges.io</a
       >.
     </div>
+    <script src="flip-coin.js"></script>
+
   </body>
 </html>
