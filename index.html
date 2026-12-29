@@ -23,7 +23,7 @@
     <style type="text/tailwindcss">
       @theme {
         --color-clifford: #da373d;
-        --color-coin-heading_shadow: #35383F;
+        --color-coin-heading-stroke: #35383F;
         --color-coin-text: #ECEDF0;
         --color-coin-button_bg: #1F6FB0;
         --color-coin-button_shadow: #23649b;
@@ -33,14 +33,6 @@
       }
     </style>
 
-     <!-- Heading Text Shadow 
-text-shadow: 2px 2px 0px #35383f;
--webkit-text-stroke-width: 5px;
--webkit-text-stroke-color: #35383f; -->
-
- <!-- Button Shadow 
-box-shadow: 0px 4px 0px 0px #23649b; -->
-
     <!--You are welcome to delete these styles or modify them in your own stylesheet -->
     <style>
       .kanit-regular {
@@ -48,12 +40,6 @@ box-shadow: 0px 4px 0px 0px #23649b; -->
         font-weight: 400;
         font-style: normal;
       }
-
-      /* * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      } */
 
       body {
         height: 100vh;
@@ -71,18 +57,17 @@ box-shadow: 0px 4px 0px 0px #23649b; -->
       }
     </style>
   </head>
-  <body class="kanit-regular bg-coin-bg">
-    <main class="py-12 p-4">
+  <body class="kanit-regular">
+    <main class="py-12 p-4 bg-coin-bg">
       <section class="text-center text-coin-text">
-        <h1 class="text-6xl font-semibold text-shadow-(--heading-shadow) mb-5">Flip a Coin Game</h1>
+        <h1 class="text-6xl font-semibold text-shadow-(--heading-shadow) stroke-coin-heading-stroke stroke-5 mb-5">Flip a Coin Game</h1>
         <h2 class="text-2xl font-semibold mb-12">Press the coin or the button to flip the coin</h2>
         <div class="flex flex-col items-center gap-8 mb-9">
-          <img src="resources/heads.svg" alt="heads">
+          <img id="coin-heads" src="resources/heads.svg" alt="heads">
+          <img id="coin-tails" class="hidden" src="resources/tails.svg" alt="tails">
           <img src="resources/shadow.svg" alt="shadow">
         </div>
-        <!-- <div><img src="resources/tails.svg" alt="tails"></div> -->
-        <h3 class="text-2xl font-semibold mb-12">Head</h3>
-        <!-- <p>Tail</p> -->
+        <h3 id="result-display" class="text-2xl font-semibold mb-12">Heads</h3>
         <button 
         id="btn_random" 
         class="text-xl font-semibold bg-coin-button_bg py-2 px-8 rounded-lg shadow-(--button-shadow)"
@@ -91,7 +76,7 @@ box-shadow: 0px 4px 0px 0px #23649b; -->
     </main>  
 
     <div class="author-info">
-      Coded by <a href="#">Your Name Here</a> | Challenge by
+      Coded by <a href="https://developwebadnan.github.io/web-dev-portfolio/" target="_blank">Adnan</a> | Challenge by
       <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
         >devChallenges.io</a
       >.
